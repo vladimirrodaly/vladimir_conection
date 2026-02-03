@@ -1,16 +1,15 @@
-# Eliana - React JS Portfolio Template
+# Vladimir - React JS Portfolio Template
 #### Preview
-
- - [Demo](https://themewagon.github.io/eliana-react/)
+https://vladimirrodaly.github.io/vladimir_conection/
 
 #### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/eliana-react/)
+ - [Download from git@github.com:vladimirrodaly/vladimir_conection.git)
 
 ## Getting Started
 
 1. Clone Repository
 ```
-git clone https://github.com/themewagon/eliana-react.git
+gh repo clone vladimirrodaly/vladimir_conection
 ```
 2. Install Dependencies
 ```
@@ -30,11 +29,9 @@ bun dev
 
 ## Author 
 ```
-Design and code is completely written by PrebuiltUI and development team. 
+Design and code is completely written by vladimir for your conection public tech. 
 ```
 
 ## License
+    • Developed by <a href="https://themewagon.com" target="_blank">Vladimir</a> • All rights reserved.
 
- - Design and Code is Copyright &copy; <a href="https://prebuiltui.com/" target="_blank">PrebuiltUI</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
